@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oasis Restaurant Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #F5EBDC; /* Light beige desert oasis theme */
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(to right, #228B22, #32CD32); /* Green gradient for oasis feel */
+            color: white;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        .subtitle {
+            font-size: 1.2em;
+            margin: 10px 0;
+            opacity: 0.9;
+        }
+        .note {
+            font-size: 0.9em;
+            margin-top: 20px;
+            font-style: italic;
+        }
+        .section {
+            display: grid;
+            grid-template-columns: 1fr 2fr; /* Two-column: left for header/image, right for items */
+            gap: 20px;
+            padding: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        .section:last-child {
+            border-bottom: none;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            color: #228B22; /* Green accent */
+            margin: 0 0 10px 0;
+            text-align: center;
+        }
+        .section-description {
+            font-size: 0.95em;
+            color: #666;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: #f0f0f0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8em;
+            color: #999;
+            margin-bottom: 10px;
+        }
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95em;
+        }
+        th, td {
+            padding: 8px 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background: #f9f9f9;
+            font-weight: 600;
+        }
+        .veg {
+            color: #228B22; /* Green for Veg */
+            font-weight: 600;
+        }
+        .nonveg {
+            color: #DC143C; /* Red for Non-Veg */
+            font-weight: 600;
+        }
+        .seafood {
+            color: #FF4500; /* Orange for Seafood */
+            font-weight: 600;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #228B22;
+            color: white;
+            font-size: 0.9em;
+        }
+        @media (max-width: 768px) {
+            .section {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Oasis Restaurant Menu</h1>
+            <p class="subtitle">Indulge in a Fusion of Flavors – Italian Classics to Asian Delights</p>
+            <p class="note">Veg options in <span class="veg">green</span> | Non-Veg in <span class="nonveg">red</span> | Seafood noted. Prices on request. Inform us of allergies.</p>
+        </header>
+
+        <!-- Pizza Section -->
+        <div class="section">
+            <div>
+                <h2>Pizza</h2>
+                <p class="section-description">Our wood-fired pizzas with hand-tossed dough.</p>
+                <div class="image-placeholder">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Margherita Pizza">
+                </div>
+            </div>
+            <div>
+                <table>
+                    <thead>
+                        <tr><th>Item</th><th>Description/Options</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Classic Margherita Pizza</td><td>Tomato, mozzarella, basil <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Farm House Pizza</td><td>Veggies, cheese <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Paneer Tikka Pizza</td><td>Marinated paneer, tikka masala <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Barbeque Chicken Pizza</td><td>BBQ chicken, onions, cheese <span class="nonveg">(Non-Veg)</span></td></tr>
+                        <tr><td>Rosemary Mushroom Pizza</td><td>Mushrooms, rosemary, garlic <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Tomato Basil Pizza</td><td>Fresh tomatoes, basil pesto <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Margherita Bufala</td><td>Buffalo mozzarella, cherry tomatoes <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Padana</td><td>Spinach, ricotta, parmesan <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Maggi (3 Cheese) Pizza</td><td>Maggi noodles with triple cheese <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Soho Pizza</td><td>Pepperoni, sausage, peppers <span class="nonveg">(Non-Veg)</span></td></tr>
+                        <tr><td>Giardiniera Overload Pizza</td><td>Pickled veggies, olives, cheese <span class="veg">(Veg)</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Pasta Section -->
+        <div class="section">
+            <div>
+                <h2>Pasta Your Way</h2>
+                <p class="section-description">Customizable in signature sauces. Choose Veg/Non-Veg/Seafood.</p>
+                <div class="image-placeholder">
+                    <img src="https://images.pexels.com/photos/11654236/pexels-photo-11654236.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Spaghetti Aglio e Olio">
+                </div>
+            </div>
+            <div>
+                <table>
+                    <thead>
+                        <tr><th>Item</th><th>Base & Sauce Options</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Spaghetti Aglio e Olio Pasta</td><td>Garlic, olive oil <span class="veg">(Veg)</span>/<span class="nonveg">(Non-Veg)</span>/Seafood</td></tr>
+                        <tr><td>Penne alla Arrabbiata Pasta</td><td>Spicy tomato sauce <span class="veg">(Veg)</span>/<span class="nonveg">(Non-Veg)</span></td></tr>
+                        <tr><td>Classic Penne in Alfredo Sauce</td><td>Creamy white sauce <span class="veg">(Veg)</span>/<span class="nonveg">(Non-Veg)</span>/Seafood</td></tr>
+                        <tr><td>Classic Chicken BBQ Spaghetti</td><td>BBQ sauce, cheese <span class="nonveg">(Non-Veg)</span></td></tr>
+                        <tr><td>Penne in Creamy Pesto Sauce</td><td>Pesto cream base <span class="veg">(Veg)</span>/Chicken/Seafood</td></tr>
+                        <tr><td>Macaroni in Alfredo Sauce</td><td>Elbow pasta in white sauce <span class="veg">(Veg)</span>/Chicken/Prawns</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Soups Section -->
+        <div class="section">
+            <div>
+                <h2>Soups</h2>
+                <p class="section-description">Warm, comforting starters.</p>
+                <div class="image-placeholder">
+                    <img src="https://images.pexels.com/photos/17302314/pexels-photo-17302314.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Cream of Tomato Soup">
+                </div>
+            </div>
+            <div>
+                <table>
+                    <thead>
+                        <tr><th>Item</th><th>Description/Options</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Cream of Tomato Soup</td><td>Silky tomato base <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Cream of Broccoli Soup</td><td>Fresh broccoli cream <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Cream of Mushroom Soup</td><td>Earthy mushroom blend <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Minestrone Soup</td><td>Vegetable medley <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Three Jade Soup</td><td>Trio of greens <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Tom Kha Gai Soup</td><td>Coconut herb broth <span class="veg">(Veg)</span>/<span class="nonveg">(Non-Veg)</span></td></tr>
+                        <tr><td>Tom Yum Soup</td><td>Spicy Thai sour <span class="veg">(Veg)</span>/<span class="nonveg">(Non-Veg)</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Starters Section -->
+        <div class="section">
+            <div>
+                <h2>Starters</h2>
+                <p class="section-description">Crispy bites to kick off your meal.</p>
+                <div class="image-placeholder">
+                    <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="BBQ Chicken Wings">
+                </div>
+            </div>
+            <div>
+                <ul>
+                    <li>Bruschetta: Toasted bread with toppings <span class="veg">(Veg)</span>/Paneer/Chicken</li>
+                    <li>Nachos: Crispy chips, cheese, salsa <span class="veg">(Veg)</span>/Paneer/Chicken</li>
+                    <li>Quesadillas: Grilled cheese tortillas <span class="veg">(Veg)</span>/Paneer/Chicken</li>
+                    <li>Enchiladas: Rolled tortillas in sauce <span class="veg">(Veg)</span>/Paneer/Chicken</li>
+                    <li>Classic Chicken Wings in BBQ Sauce: Spicy glazed <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Cheesy Creamy Pineapple: Chunks in cheese sauce <span class="veg">(Veg)</span></li>
+                    <li>Fish Fingers: Breaded strips <span class="seafood">(Seafood)</span></li>
+                    <li>BBQ Cottage Cheese Sticks: Grilled paneer <span class="veg">(Veg)</span></li>
+                    <li>Fish 'n' Chips: Fried with fries <span class="seafood">(Seafood)</span></li>
+                    <li>Chicken Popcorn: Bite-sized fried <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Sri Lankan Chicken: Spiced curry grilled <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Mongolian Chicken: Stir-fried with scallions <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Kom-Pow Chicken: Cambodian grilled <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Kom-Pow Potato: Spiced potato <span class="veg">(Veg)</span></li>
+                    <li>Peri Peri Chicken: African-spiced <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Stir-Fried Chicken with Pineapple & Peppers: Sweet-savory <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Chicken Shashlik: Skewered kebabs <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Paneer Shashlik: Paneer version <span class="veg">(Veg)</span></li>
+                    <li>Cheese Corn Balls: Crispy fritters <span class="veg">(Veg)</span></li>
+                    <li>Chicken Nuggets: Classic fried <span class="nonveg">(Non-Veg)</span></li>
+                    <li>Chicken Roulade: Rolled stuffed <span class="nonveg">(Non-Veg)</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Continental Mains Section -->
+        <div class="section">
+            <div>
+                <h2>Continental Mains</h2>
+                <p class="section-description">Hearty European entrees, served with sides.</p>
+                <div class="image-placeholder">
+                    <img src="https://images.pexels.com/photos/6646910/pexels-photo-6646910.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Grilled Chicken">
+                </div>
+            </div>
+            <div>
+                <table>
+                    <thead>
+                        <tr><th>Item</th><th>Description/Options</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Char-Grilled</td><td>Flame-kissed skewers Chicken/Paneer/Prawns</td></tr>
+                        <tr><td>Chicken Stroganoff</td><td>Creamy mushroom sauce Chicken/Paneer/Prawns</td></tr>
+                        <tr><td>Lasagne</td><td>Layered pasta bake <span class="veg">(Veg)</span>/Chicken/Prawns</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Chinese Salads Section -->
+        <div class="section">
+            <div>
+                <h2>Chinese Salads</h2>
+                <p class="section-description">Light, refreshing Asian flavors.</p>
+                <div class="image-placeholder">
+                    <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Papaya Salad">
+                </div>
+            </div>
+            <div>
+                <table>
+                    <thead>
+                        <tr><th>Item</th><th>Description</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Som Tam Salad</td><td>Thai papaya salad <span class="veg">(Veg)</span></td></tr>
+                        <tr><td>Kimchi Salad</td><td>Fermented cabbage mix <span class="veg">(Veg)</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <footer>
+            <p>Oasis Restaurant – Where Flavors Meet Oasis | New Delhi | Open Daily 12PM-11PM | +91-XXX-XXXXXXX</p>
+        </footer>
+    </div>
+</body>
+</html>
